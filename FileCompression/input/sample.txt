@@ -1,0 +1,1068 @@
+AGROVISION AI — NOTEBOOK AUDIT SUMMARY
+======================================================================
+
+NOTEBOOK
+{
+  "path": "/content/drive/MyDrive/Colab Notebooks (1)/cornmodel.ipynb",
+  "filename": "cornmodel.ipynb",
+  "file_size_bytes": 2793728,
+  "sha256": "2be0782a79d0e62854c587813bb2c9db070bcbb39848fb5769061e0d1a78f79d",
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "cell_count": 46
+}
+
+ENVIRONMENT
+{
+  "python_version": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.6.122+-x86_64-with-glibc2.39",
+  "working_directory": "/content",
+  "numpy_version": "2.1.3",
+  "pandas_version": "2.2.3",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.13.2",
+  "available_gpus": [],
+  "pytorch_version": "2.11.0+cpu",
+  "cuda_available": false
+}
+
+RUNTIME VARIABLES
+{
+  "model_path": {
+    "type": "<class 'str'>",
+    "value": "'/content/drive/MyDrive/AgroVision_Models/crop_router/stageB_classifier/best_crop_classifier.keras'"
+  }
+}
+
+AUTOMATICALLY DETECTED METRICS
+{
+  "accuracy": [
+    {
+      "matched_text": "accuracy: 0.8727",
+      "value": "0.8727"
+    },
+    {
+      "matched_text": "accuracy: 0.8815",
+      "value": "0.8815"
+    },
+    {
+      "matched_text": "accuracy: 0.9139",
+      "value": "0.9139"
+    },
+    {
+      "matched_text": "accuracy: 0.9026",
+      "value": "0.9026"
+    },
+    {
+      "matched_text": "accuracy: 0.8990",
+      "value": "0.8990"
+    },
+    {
+      "matched_text": "accuracy: 0.9202",
+      "value": "0.9202"
+    },
+    {
+      "matched_text": "accuracy: 0.9109",
+      "value": "0.9109"
+    },
+    {
+      "matched_text": "accuracy: 0.9104",
+      "value": "0.9104"
+    },
+    {
+      "matched_text": "accuracy: 0.9311",
+      "value": "0.9311"
+    },
+    {
+      "matched_text": "accuracy: 0.9224",
+      "value": "0.9224"
+    },
+    {
+      "matched_text": "accuracy: 0.9178",
+      "value": "0.9178"
+    },
+    {
+      "matched_text": "accuracy: 0.9296",
+      "value": "0.9296"
+    },
+    {
+      "matched_text": "accuracy: 0.9287",
+      "value": "0.9287"
+    },
+    {
+      "matched_text": "accuracy: 0.9282",
+      "value": "0.9282"
+    },
+    {
+      "matched_text": "accuracy: 0.9327",
+      "value": "0.9327"
+    },
+    {
+      "matched_text": "accuracy: 0.9284",
+      "value": "0.9284"
+    },
+    {
+      "matched_text": "accuracy: 0.9272",
+      "value": "0.9272"
+    },
+    {
+      "matched_text": "accuracy: 0.9311",
+      "value": "0.9311"
+    },
+    {
+      "matched_text": "accuracy: 0.9257",
+      "value": "0.9257"
+    },
+    {
+      "matched_text": "accuracy: 0.9258",
+      "value": "0.9258"
+    },
+    {
+      "matched_text": "accuracy: 0.9327",
+      "value": "0.9327"
+    },
+    {
+      "matched_text": "accuracy: 0.9273",
+      "value": "0.9273"
+    },
+    {
+      "matched_text": "accuracy: 0.9251",
+      "value": "0.9251"
+    },
+    {
+      "matched_text": "accuracy: 0.9343",
+      "value": "0.9343"
+    },
+    {
+      "matched_text": "accuracy: 0.9327",
+      "value": "0.9327"
+    },
+    {
+      "matched_text": "accuracy: 0.9355",
+      "value": "0.9355"
+    },
+    {
+      "matched_text": "accuracy: 0.9358",
+      "value": "0.9358"
+    },
+    {
+      "matched_text": "accuracy: 0.9313",
+      "value": "0.9313"
+    },
+    {
+      "matched_text": "accuracy: 0.9302",
+      "value": "0.9302"
+    },
+    {
+      "matched_text": "accuracy: 0.9374",
+      "value": "0.9374"
+    },
+    {
+      "matched_text": "accuracy: 0.9393",
+      "value": "0.9393"
+    },
+    {
+      "matched_text": "accuracy: 0.9402",
+      "value": "0.9402"
+    },
+    {
+      "matched_text": "accuracy: 0.9374",
+      "value": "0.9374"
+    },
+    {
+      "matched_text": "accuracy: 0.9409",
+      "value": "0.9409"
+    },
+    {
+      "matched_text": "accuracy: 0.9406",
+      "value": "0.9406"
+    },
+    {
+      "matched_text": "accuracy: 0.9358",
+      "value": "0.9358"
+    },
+    {
+      "matched_text": "accuracy: 0.9429",
+      "value": "0.9429"
+    },
+    {
+      "matched_text": "accuracy: 0.9443",
+      "value": "0.9443"
+    },
+    {
+      "matched_text": "accuracy: 0.9296",
+      "value": "0.9296"
+    },
+    {
+      "matched_text": "accuracy: 0.9405",
+      "value": "0.9405"
+    },
+    {
+      "matched_text": "accuracy: 0.9386",
+      "value": "0.9386"
+    },
+    {
+      "matched_text": "accuracy: 0.9374",
+      "value": "0.9374"
+    },
+    {
+      "matched_text": "accuracy: 0.9384",
+      "value": "0.9384"
+    },
+    {
+      "matched_text": "accuracy: 0.9399",
+      "value": "0.9399"
+    },
+    {
+      "matched_text": "accuracy: 0.9390",
+      "value": "0.9390"
+    },
+    {
+      "matched_text": "accuracy: 0.9436",
+      "value": "0.9436"
+    },
+    {
+      "matched_text": "accuracy: 0.9453",
+      "value": "0.9453"
+    },
+    {
+      "matched_text": "accuracy: 0.9374",
+      "value": "0.9374"
+    },
+    {
+      "matched_text": "accuracy: 0.9489",
+      "value": "0.9489"
+    },
+    {
+      "matched_text": "accuracy: 0.9476",
+      "value": "0.9476"
+    },
+    {
+      "matched_text": "accuracy: 0.9405",
+      "value": "0.9405"
+    },
+    {
+      "matched_text": "accuracy: 0.9523",
+      "value": "0.9523"
+    },
+    {
+      "matched_text": "accuracy: 0.9520",
+      "value": "0.9520"
+    },
+    {
+      "matched_text": "accuracy: 0.9390",
+      "value": "0.9390"
+    },
+    {
+      "matched_text": "accuracy: 0.9503",
+      "value": "0.9503"
+    },
+    {
+      "matched_text": "accuracy: 0.9533",
+      "value": "0.9533"
+    },
+    {
+      "matched_text": "accuracy: 0.9452",
+      "value": "0.9452"
+    },
+    {
+      "matched_text": "accuracy: 0.9575",
+      "value": "0.9575"
+    },
+    {
+      "matched_text": "accuracy: 0.9587",
+      "value": "0.9587"
+    },
+    {
+      "matched_text": "accuracy: 0.9468",
+      "value": "0.9468"
+    },
+    {
+      "matched_text": "accuracy: 0.9553",
+      "value": "0.9553"
+    },
+    {
+      "matched_text": "accuracy: 0.9584",
+      "value": "0.9584"
+    },
+    {
+      "matched_text": "accuracy: 0.9468",
+      "value": "0.9468"
+    },
+    {
+      "matched_text": "accuracy: 0.9652",
+      "value": "0.9652"
+    },
+    {
+      "matched_text": "accuracy: 0.9641",
+      "value": "0.9641"
+    },
+    {
+      "matched_text": "accuracy: 0.9484",
+      "value": "0.9484"
+    },
+    {
+      "matched_text": "accuracy: 0.9582",
+      "value": "0.9582"
+    },
+    {
+      "matched_text": "accuracy: 0.9604",
+      "value": "0.9604"
+    },
+    {
+      "matched_text": "accuracy: 0.9468",
+      "value": "0.9468"
+    },
+    {
+      "matched_text": "accuracy: 0.9707",
+      "value": "0.9707"
+    },
+    {
+      "matched_text": "accuracy: 0.9681",
+      "value": "0.9681"
+    },
+    {
+      "matched_text": "accuracy: 0.9499",
+      "value": "0.9499"
+    },
+    {
+      "matched_text": "accuracy: 0.9711",
+      "value": "0.9711"
+    },
+    {
+      "matched_text": "accuracy: 0.9668",
+      "value": "0.9668"
+    },
+    {
+      "matched_text": "accuracy: 0.9499",
+      "value": "0.9499"
+    },
+    {
+      "matched_text": "accuracy: 0.9638",
+      "value": "0.9638"
+    },
+    {
+      "matched_text": "accuracy: 0.9688",
+      "value": "0.9688"
+    },
+    {
+      "matched_text": "accuracy: 0.9515",
+      "value": "0.9515"
+    },
+    {
+      "matched_text": "accuracy: 0.9741",
+      "value": "0.9741"
+    },
+    {
+      "matched_text": "accuracy: 0.9718",
+      "value": "0.9718"
+    },
+    {
+      "matched_text": "accuracy: 0.9562",
+      "value": "0.9562"
+    },
+    {
+      "matched_text": "accuracy: 0.9665",
+      "value": "0.9665"
+    },
+    {
+      "matched_text": "accuracy: 0.9705",
+      "value": "0.9705"
+    },
+    {
+      "matched_text": "accuracy: 0.9546",
+      "value": "0.9546"
+    },
+    {
+      "matched_text": "accuracy: 0.9722",
+      "value": "0.9722"
+    },
+    {
+      "matched_text": "accuracy: 0.9748",
+      "value": "0.9748"
+    },
+    {
+      "matched_text": "accuracy: 0.9484",
+      "value": "0.9484"
+    },
+    {
+      "matched_text": "accuracy: 0.9741",
+      "value": "0.9741"
+    },
+    {
+      "matched_text": "accuracy: 0.9742",
+      "value": "0.9742"
+    },
+    {
+      "matched_text": "accuracy: 0.9562",
+      "value": "0.9562"
+    },
+    {
+      "matched_text": "accuracy: 0.9811",
+      "value": "0.9811"
+    },
+    {
+      "matched_text": "accuracy: 0.9765",
+      "value": "0.9765"
+    },
+    {
+      "matched_text": "accuracy: 0.9531",
+      "value": "0.9531"
+    },
+    {
+      "matched_text": "accuracy: 0.9793",
+      "value": "0.9793"
+    },
+    {
+      "matched_text": "accuracy: 0.9742",
+      "value": "0.9742"
+    },
+    {
+      "matched_text": "accuracy: 0.9577",
+      "value": "0.9577"
+    },
+    {
+      "matched_text": "accuracy: 0.9746",
+      "value": "0.9746"
+    },
+    {
+      "matched_text": "accuracy: 0.9742",
+      "value": "0.9742"
+    },
+    {
+      "matched_text": "accuracy: 0.9484",
+      "value": "0.9484"
+    },
+    {
+      "matched_text": "accuracy: 0.9808",
+      "value": "0.9808"
+    },
+    {
+      "matched_text": "accuracy: 0.9782",
+      "value": "0.9782"
+    },
+    {
+      "matched_text": "accuracy: 0.9562",
+      "value": "0.9562"
+    },
+    {
+      "matched_text": "accuracy: 0.9752",
+      "value": "0.9752"
+    },
+    {
+      "matched_text": "accuracy: 0.9799",
+      "value": "0.9799"
+    },
+    {
+      "matched_text": "accuracy: 0.9562",
+      "value": "0.9562"
+    },
+    {
+      "matched_text": "Accuracy:           0.9562",
+      "value": "0.9562"
+    },
+    {
+      "matched_text": "Accuracy:  0.9446",
+      "value": "0.9446"
+    },
+    {
+      "matched_text": "Accuracy:           0.9609",
+      "value": "0.9609"
+    },
+    {
+      "matched_text": "Accuracy:  0.9482",
+      "value": "0.9482"
+    }
+  ],
+  "validation_accuracy": [
+    {
+      "matched_text": "val_accuracy: 0.9139",
+      "value": "0.9139"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9202",
+      "value": "0.9202"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9311",
+      "value": "0.9311"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9296",
+      "value": "0.9296"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9327",
+      "value": "0.9327"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9311",
+      "value": "0.9311"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9327",
+      "value": "0.9327"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9343",
+      "value": "0.9343"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9358",
+      "value": "0.9358"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9374",
+      "value": "0.9374"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9374",
+      "value": "0.9374"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9358",
+      "value": "0.9358"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9296",
+      "value": "0.9296"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9374",
+      "value": "0.9374"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9390",
+      "value": "0.9390"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9374",
+      "value": "0.9374"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9405",
+      "value": "0.9405"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9390",
+      "value": "0.9390"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9452",
+      "value": "0.9452"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9468",
+      "value": "0.9468"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9468",
+      "value": "0.9468"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9484",
+      "value": "0.9484"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9468",
+      "value": "0.9468"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9499",
+      "value": "0.9499"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9499",
+      "value": "0.9499"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9515",
+      "value": "0.9515"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9562",
+      "value": "0.9562"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9546",
+      "value": "0.9546"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9484",
+      "value": "0.9484"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9562",
+      "value": "0.9562"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9531",
+      "value": "0.9531"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9577",
+      "value": "0.9577"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9484",
+      "value": "0.9484"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9562",
+      "value": "0.9562"
+    },
+    {
+      "matched_text": "val_accuracy: 0.9562",
+      "value": "0.9562"
+    }
+  ],
+  "test_loss": [],
+  "macro_f1": [
+    {
+      "matched_text": "Macro Recall:       0.9446\nMacro F1:            0.9439",
+      "value": "0.9439"
+    },
+    {
+      "matched_text": "Macro Recall:       0.9482\nMacro F1:            0.9512",
+      "value": "0.9512"
+    }
+  ],
+  "weighted_f1": [
+    {
+      "matched_text": "Weighted Recall:    0.9562\nWeighted F1:        0.9563",
+      "value": "0.9563"
+    },
+    {
+      "matched_text": "Weighted Recall:    0.9609\nWeighted F1:        0.9607",
+      "value": "0.9607"
+    }
+  ]
+}
+
+IMPORTANT SOURCE-CODE MATCHES
+
+--- DATASET_PATHS_AND_SOURCES ---
+Line 2: drive.mount('/content/drive')
+Line 6: DATASET_DIR = "/content/drive/MyDrive/datasets"
+Line 8: print("Contents of datasets folder:")
+Line 9: print(os.listdir(DATASET_DIR))
+Line 14:     d for d in os.listdir(DATASET_DIR)
+Line 22:     class_dir = os.path.join(DATASET_DIR, cls)
+Line 39:     class_dir = os.path.join(DATASET_DIR, cls)
+Line 79:     class_dir = os.path.join(DATASET_DIR, cls)
+Line 130:     class_dir = os.path.join(DATASET_DIR, cls)
+Line 229: CLEANED_DIR = "/content/drive/MyDrive/Corn_cleaned"
+Line 231: # Create cleaned dataset directory
+Line 264:     source_dir = os.path.join(DATASET_DIR, cls)
+Line 307: print(f"Cleaned dataset: {CLEANED_DIR}")
+Line 312: CLEANED_DIR = "/content/drive/MyDrive/Corn_cleaned"
+Line 320: print("===== CLEANED CORN DATASET =====")
+Line 397: manifest_df = pd.concat(
+Line 402: # Shuffle manifest deterministically
+Line 403: manifest_df = manifest_df.sample(
+Line 408: MANIFEST_PATH = "/content/drive/MyDrive/corn_split_manifest.csv"
+Line 409: MAPPING_PATH = "/content/drive/MyDrive/corn_class_mapping.json"
+Line 411: manifest_df.to_csv(MANIFEST_PATH, index=False)
+Line 420: print("Total:", len(manifest_df))
+Line 427:     manifest_df
+Line 434: print(MANIFEST_PATH)
+Line 495: raw_ds = make_dataset(train_df, training=False)
+Line 528:     print("Removed Smut from cleaned dataset.")
+Line 532: print("\nOriginal dataset is untouched:")
+Line 533: print(DATASET_DIR)
+Line 535: print("\nCleaned dataset:")
+Line 569: # Rebuild records from the FINAL cleaned dataset
+Line 622: manifest_df = pd.concat(
+Line 627: manifest_df = manifest_df.sample(
+Line 632: MANIFEST_PATH = "/content/drive/MyDrive/corn_split_manifest.csv"
+Line 633: MAPPING_PATH = "/content/drive/MyDrive/corn_class_mapping.json"
+Line 635: manifest_df.to_csv(
+Line 636:     MANIFEST_PATH,
+Line 647: print("Total:", len(manifest_df))
+Line 654:     manifest_df
+Line 661: print(MANIFEST_PATH)
+Line 677: # Load manifest
+Line 678: manifest_df = pd.read_csv(
+Line 679:     "/content/drive/MyDrive/corn_split_manifest.csv"
+Line 686:     "/content/drive/MyDrive/corn_class_mapping.json",
+Line 699: train_df = manifest_df[
+Line 700:     manifest_df["split"] == "train"
+Line 703: val_df = manifest_df[
+Line 704:     manifest_df["split"] == "validation"
+Line 707: test_df = manifest_df[
+Line 708:     manifest_df["split"] == "test"
+Line 784: # Dataset builder
+Line 787: def make_dataset(df, training=False):
+Line 792:     ds = tf.data.Dataset.from_tensor_slices(
+Line 824: train_ds = make_dataset(
+Line 829: val_ds = make_dataset(
+Line 834: test_ds = make_dataset(
+Line 839: print("Datasets created successfully.")
+Line 979: EXPERIMENT_DIR = "/content/drive/MyDrive/AgroVision_Corn_EfficientNetB0"
+Line 1580: BEST_WEIGHTS = "/content/drive/MyDrive/AgroVision_Corn_EfficientNetB0/stage2_finetuning/checkpoints/stage2_best.weights.h5"
+Line 1649: MODEL_DIR = "/content/drive/MyDrive/AgroVision_Corn_EfficientNetB0/final_model"
+Line 1674: TEST_DIR = "/content/drive/MyDrive/corn_test"
+Line 1676: print("Exists:", os.path.exists(TEST_DIR))
+Line 1678: if os.path.exists(TEST_DIR):
+Line 1680:     for item in sorted(os.listdir(TEST_DIR)):
+Line 1689: MODEL_PATH = "/content/drive/MyDrive/AgroVision_Corn_EfficientNetB0/final_model/Corn_EfficientNetB0.keras"
+Line 1699: TEST_DIR = "/content/drive/MyDrive/corn_test"
+Line 1703: for filename in sorted(os.listdir(TEST_DIR)):
+Line 1704:     filepath = os.path.join(TEST_DIR, filename)
+
+--- SPLITTING_AND_LEAKAGE ---
+Line 97: duplicate_groups = {
+Line 103: duplicate_count = sum(len(files) - 1 for files in duplicate_groups.values())
+Line 105: print("\n===== EXACT DUPLICATE CHECK =====")
+Line 108: print(f"Duplicate groups: {len(duplicate_groups)}")
+Line 109: print(f"Duplicate copies: {duplicate_count}")
+Line 111: if duplicate_groups:
+Line 112:     print("\n===== DUPLICATE GROUPS =====")
+Line 114:     for i, (h, files) in enumerate(duplicate_groups.items(), start=1):
+Line 140:                 phash = imagehash.phash(img)
+Line 142:             hashes[path] = phash
+Line 158: near_duplicate_pairs = []
+Line 167:             near_duplicate_pairs.append(
+Line 171: near_duplicate_pairs.sort(key=lambda x: x[0])
+Line 173: print("===== PERCEPTUAL NEAR-DUPLICATE CHECK =====")
+Line 176: print(f"Near-duplicate pairs found: {len(near_duplicate_pairs)}")
+Line 178: if near_duplicate_pairs:
+Line 182:         near_duplicate_pairs, start=1
+Line 192: # Show all near-duplicate candidates
+Line 193: n = len(near_duplicate_pairs)
+Line 202:     near_duplicate_pairs, start=1
+Line 237: for distance, path1, path2 in near_duplicate_pairs:
+Line 254: # Copy all original images except confirmed duplicate copies
+Line 285:     "duplicate_removal_log.csv"
+Line 305: print(f"Duplicate copies removed: {len(removed_files)}")
+Line 343: from sklearn.model_selection import train_test_split
+Line 345: SEED = 42
+Line 374: train_df, temp_df = train_test_split(
+Line 376:     test_size=0.30,
+Line 378:     random_state=SEED
+Line 381: # Split remaining 30% into 15% validation + 15% test
+Line 382: val_df, test_df = train_test_split(
+Line 384:     test_size=0.50,
+Line 386:     random_state=SEED
+Line 393: train_df["split"] = "train"
+Line 394: val_df["split"] = "validation"
+Line 395: test_df["split"] = "test"
+Line 405:     random_state=SEED
+Line 408: MANIFEST_PATH = "/content/drive/MyDrive/corn_split_manifest.csv"
+Line 416: print("\n===== SPLIT SUMMARY =====")
+Line 428:     .groupby(["class_name", "split"])
+Line 565: from sklearn.model_selection import train_test_split
+Line 567: SEED = 42
+Line 599: train_df, temp_df = train_test_split(
+Line 601:     test_size=0.30,
+Line 603:     random_state=SEED
+Line 607: val_df, test_df = train_test_split(
+Line 609:     test_size=0.50,
+Line 611:     random_state=SEED
+Line 618: train_df["split"] = "train"
+Line 619: val_df["split"] = "validation"
+Line 620: test_df["split"] = "test"
+Line 629:     random_state=SEED
+Line 632: MANIFEST_PATH = "/content/drive/MyDrive/corn_split_manifest.csv"
+Line 643: print("\n===== SPLIT SUMMARY =====")
+Line 655:     .groupby(["class_name", "split"])
+Line 671: SEED = 42
+Line 679:     "/content/drive/MyDrive/corn_split_manifest.csv"
+Line 698: # Split dataframes
+Line 700:     manifest_df["split"] == "train"
+Line 704:     manifest_df["split"] == "validation"
+Line 708:     manifest_df["split"] == "test"
+Line 711: print("\nSplit sizes:")
+Line 725: SEED = 42
+Line 758:         seed=SEED
+Line 762:         seed=SEED
+Line 766:         seed=SEED
+Line 770:         seed=SEED
+Line 799:             seed=SEED,
+
+--- MODEL_ARCHITECTURE ---
+Line 745:     # EfficientNet preprocessing will be handled by the model.
+Line 755: train_augmentation = tf.keras.Sequential([
+Line 928: # EfficientNet-B0 backbone
+Line 929: base_model = keras.applications.EfficientNetB0(
+Line 930:     include_top=False,
+Line 932:     input_shape=(*IMG_SIZE, 3)
+Line 936: base_model.trainable = False
+Line 941: x = base_model(inputs, training=False)
+Line 942: x = layers.GlobalAveragePooling2D()(x)
+Line 943: x = layers.Dropout(0.30)(x)
+Line 945: outputs = layers.Dense(
+Line 951: model = keras.Model(
+Line 954:     name="Corn_EfficientNetB0"
+Line 957: model.summary()
+Line 979: EXPERIMENT_DIR = "/content/drive/MyDrive/AgroVision_Corn_EfficientNetB0"
+Line 1068: plt.title("Corn EfficientNet-B0 — Stage 1 Accuracy")
+Line 1090: plt.title("Corn EfficientNet-B0 — Stage 1 Loss")
+Line 1101: # First make the EfficientNet backbone trainable
+Line 1102: base_model.trainable = True
+Line 1105: # Keep BatchNormalization frozen throughout fine-tuning.
+Line 1114:         layer.trainable = False
+Line 1116:     elif isinstance(layer, keras.layers.BatchNormalization):
+Line 1117:         layer.trainable = False
+Line 1120:         layer.trainable = True
+Line 1126: trainable_layers = 0
+Line 1127: trainable_params = 0
+Line 1132:     if layer.trainable:
+Line 1133:         trainable_layers += 1
+Line 1134:         trainable_params += layer.count_params()
+Line 1137:         frozen_params += layer.count_params()
+Line 1139: print(f"Trainable backbone layers: {trainable_layers}")
+Line 1141: print(f"Trainable backbone params: {trainable_params:,}")
+Line 1144: print("\n===== TRAINABLE LAYERS =====")
+Line 1147:     if layer.trainable:
+Line 1157: print("model.trainable =", model.trainable)
+Line 1160: print("base_model.trainable =", base_model.trainable)
+Line 1171:         f"trainable={layer.trainable}"
+Line 1174: print("\n4. Trainable weights:")
+Line 1175: print("Number of trainable weight tensors:", len(model.trainable_weights))
+Line 1177:     "Number of trainable parameters:",
+Line 1178:     sum(tf.size(w).numpy() for w in model.trainable_weights)
+Line 1181: print("\n5. Model trainable variables:")
+Line 1182: for w in model.trainable_weights[:10]:
+Line 1185: # Get the EfficientNet backbone directly from the complete model
+Line 1186: model_backbone = model.get_layer("efficientnetb0")
+Line 1193: print("base_model.trainable:",
+Line 1194:       base_model.trainable)
+Line 1196: print("model_backbone.trainable:",
+Line 1197:       model_backbone.trainable)
+Line 1211:         f"trainable={layer.trainable}"
+Line 1220:     layer.trainable = False
+Line 1232:         if isinstance(layer, keras.layers.BatchNormalization):
+Line 1233:             layer.trainable = False
+Line 1235:             layer.trainable = True
+Line 1238: # Keep outer model trainable.
+Line 1240: # base_model.trainable, because that would recursively affect children.
+Line 1241: model.trainable = True
+Line 1246: trainable_backbone = [
+Line 1248:     if layer.trainable
+Line 1253:     if not layer.trainable
+Line 1256: trainable_backbone_params = sum(
+Line 1257:     layer.count_params()
+Line 1258:     for layer in trainable_backbone
+Line 1262:     layer.count_params()
+Line 1266: trainable_model_params = sum(
+Line 1268:     for w in model.trainable_weights
+Line 1274: print(f"Trainable backbone layers: {len(trainable_backbone)}")
+Line 1276: print(f"Trainable backbone params: {trainable_backbone_params:,}")
+Line 1288:         f"trainable={layer.trainable}"
+Line 1292: print(f"Trainable weight tensors: {len(model.trainable_weights)}")
+Line 1293: print(f"Trainable parameters:      {trainable_model_params:,}")
+Line 1315: print("\nTrainable parameters:")
+Line 1316: print(f"{sum(w.shape.num_elements() for w in model.trainable_weights):,}")
+Line 1535: print("===== CORN EFFICIENTNET-B0 — FINAL TEST METRICS =====")
+Line 1580: BEST_WEIGHTS = "/content/drive/MyDrive/AgroVision_Corn_EfficientNetB0/stage2_finetuning/checkpoints/stage2_best.weights.h5"
+Line 1597: base_model = keras.applications.EfficientNetB0(
+Line 1598:     include_top=False,
+Line 1600:     input_shape=(*IMG_SIZE, 3)
+Line 1607:     layer.trainable = False
+Line 1616:         if isinstance(layer, keras.layers.BatchNormalization):
+Line 1617:             layer.trainable = False
+Line 1619:             layer.trainable = True
+Line 1623: x = base_model(inputs, training=False)
+Line 1624: x = layers.GlobalAveragePooling2D()(x)
+Line 1625: x = layers.Dropout(0.30)(x)
+Line 1626: outputs = layers.Dense(
+Line 1632: corn_model = keras.Model(
+Line 1635:     name="Corn_EfficientNetB0"
+Line 1643: print("Input shape:", corn_model.input_shape)
+Line 1645: print("Trainable parameters:", corn_model.count_params())
+Line 1647: # Save the complete Corn EfficientNet-B0 model
+Line 1649: MODEL_DIR = "/content/drive/MyDrive/AgroVision_Corn_EfficientNetB0/final_model"
+Line 1650: MODEL_PATH = f"{MODEL_DIR}/Corn_EfficientNetB0.keras"
+Line 1664: reloaded_model = keras.models.load_model(MODEL_PATH)
+Line 1668: print("Input:", reloaded_model.input_shape)
+Line 1670: print("Parameters:", reloaded_model.count_params())
+Line 1689: MODEL_PATH = "/content/drive/MyDrive/AgroVision_Corn_EfficientNetB0/final_model/Corn_EfficientNetB0.keras"
+Line 1690: model = keras.models.load_model(MODEL_PATH)
+
+--- TRAINING_CONFIGURATION ---
+Line 466: from sklearn.utils.class_weight import compute_class_weight
+Line 471: weights = compute_class_weight(
+Line 472:     class_weight="balanced",
+Line 477: class_weights = {
+Line 489:         f"weight={class_weights[int(idx)]:.4f}"
+Line 670: BATCH_SIZE = 32
+Line 724: BATCH_SIZE = 32
+Line 756:     tf.keras.layers.RandomFlip(
+Line 760:     tf.keras.layers.RandomRotation(
+Line 764:     tf.keras.layers.RandomZoom(
+Line 815:         BATCH_SIZE,
+Line 873: from sklearn.utils.class_weight import compute_class_weight
+Line 878: weights = compute_class_weight(
+Line 879:     class_weight="balanced",
+Line 884: class_weights = {
+Line 898:         f"weight={class_weights[int(idx)]:.4f}"
+Line 961: model.compile(
+Line 962:     optimizer=keras.optimizers.Adam(
+Line 963:         learning_rate=INITIAL_LR
+Line 972: print(f"Optimizer: Adam")
+Line 991:     keras.callbacks.ModelCheckpoint(
+Line 1003:     keras.callbacks.EarlyStopping(
+Line 1011:     keras.callbacks.ReduceLROnPlateau(
+Line 1028: EPOCHS_STAGE1 = 15
+Line 1031: print(f"Epochs: {EPOCHS_STAGE1}")
+Line 1034: print(f"Batch size: {BATCH_SIZE}")
+Line 1037: history_stage1 = model.fit(
+Line 1040:     epochs=EPOCHS_STAGE1,
+Line 1041:     class_weight=class_weights,
+Line 1050: epochs = range(1, len(history_dict["loss"]) + 1)
+Line 1055:     epochs,
+Line 1061:     epochs,
+Line 1077:     epochs,
+Line 1083:     epochs,
+Line 1299: model.compile(
+Line 1300:     optimizer=keras.optimizers.Adam(
+Line 1301:         learning_rate=FINE_TUNE_LR
+Line 1310: print("Optimizer: Adam")
+Line 1340:     keras.callbacks.ModelCheckpoint(
+Line 1352:     keras.callbacks.EarlyStopping(
+Line 1360:     keras.callbacks.ReduceLROnPlateau(
+Line 1379: STAGE2_EPOCHS = 20
+Line 1381: history_stage2 = model.fit(
+Line 1384:     epochs=STAGE2_EPOCHS,
+Line 1385:     class_weight=class_weights,
+
+--- LABELS_AND_CLASS_MAPPINGS ---
+Line 366: class_names = sorted(df["class_name"].unique())
+Line 367: class_to_idx = {
+Line 368:     cls: idx for idx, cls in enumerate(class_names)
+Line 371: df["label"] = df["class_name"].map(class_to_idx)
+Line 414:     json.dump(class_to_idx, f, indent=2)
+Line 423: print(class_to_idx)
+Line 589: class_names = sorted(df["class_name"].unique())
+Line 591: class_to_idx = {
+Line 593:     for idx, cls in enumerate(class_names)
+Line 596: df["label"] = df["class_name"].map(class_to_idx)
+Line 641:     json.dump(class_to_idx, f, indent=2)
+Line 650: print(class_to_idx)
+Line 689:     class_to_idx = json.load(f)
+Line 692:     int(v): k for k, v in class_to_idx.items()
+Line 696: print(class_to_idx)
+Line 1413: class_names = [
+Line 1417:     "Healthy"
+Line 1462:         target_names=class_names,
+Line 1474:     labels=np.arange(len(class_names))
+Line 1482: print("Class order:", class_names)
+Line 1505: class_names = [
+Line 1509:     "Healthy"
+Line 1554:         target_names=class_names,
+Line 1566:     labels=np.arange(len(class_names))
+Line 1574: print("Class order:", class_names)
+Line 1692: CLASS_NAMES = [
+Line 1696:     "Healthy"
+Line 1720:             "prediction": CLASS_NAMES[pred_idx],
+
+--- FEATURE_EXTRACTION_AND_FUSION ---
+Line 942: x = layers.GlobalAveragePooling2D()(x)
+Line 1402: val_probs = model.predict(val_ds, verbose=1)
+Line 1407: val_true = np.concatenate([
+Line 1496: test_probs = model.predict(test_ds, verbose=1)
+Line 1500: test_true = np.concatenate([
+Line 1624: x = layers.GlobalAveragePooling2D()(x)
+Line 1713:         probs = model.predict(x, verbose=0)[0]
+
+--- EVALUATION_METRICS ---
+Line 967:         keras.metrics.SparseCategoricalAccuracy(name="accuracy")
+Line 975: print("Metric: SparseCategoricalAccuracy")
+Line 996:         monitor="val_loss",
+Line 1004:         monitor="val_loss",
+Line 1012:         monitor="val_loss",
+Line 1056:     history_dict["accuracy"],
+Line 1057:     label="Training Accuracy"
+Line 1062:     history_dict["val_accuracy"],
+Line 1063:     label="Validation Accuracy"
+Line 1067: plt.ylabel("Accuracy")
+Line 1068: plt.title("Corn EfficientNet-B0 — Stage 1 Accuracy")
+Line 1084:     history_dict["val_loss"],
+Line 1305:         keras.metrics.SparseCategoricalAccuracy(name="accuracy")
+Line 1313: print("Metric: SparseCategoricalAccuracy")
+Line 1345:         monitor="val_loss",
+Line 1353:         monitor="val_loss",
+Line 1361:         monitor="val_loss",
+Line 1372: print("Monitor: val_loss")
+Line 1394:     classification_report,
+Line 1395:     confusion_matrix,
+Line 1396:     accuracy_score,
+Line 1397:     balanced_accuracy_score,
+Line 1403: val_preds = np.argmax(val_probs, axis=1)
+Line 1422: val_accuracy = accuracy_score(val_true, val_preds)
+Line 1423: val_balanced_acc = balanced_accuracy_score(val_true, val_preds)
+Line 1444: print(f"Accuracy:           {val_accuracy:.4f}")
+Line 1445: print(f"Balanced Accuracy:  {val_balanced_acc:.4f}")
+Line 1459:     classification_report(
+Line 1471: cm = confusion_matrix(
+Line 1488:     classification_report,
+Line 1489:     confusion_matrix,
+Line 1490:     accuracy_score,
+Line 1491:     balanced_accuracy_score,
+Line 1497: test_preds = np.argmax(test_probs, axis=1)
+Line 1514: test_accuracy = accuracy_score(test_true, test_preds)
+Line 1515: test_balanced_acc = balanced_accuracy_score(test_true, test_preds)
+Line 1536: print(f"Accuracy:           {test_accuracy:.4f}")
+Line 1537: print(f"Balanced Accuracy:  {test_balanced_acc:.4f}")
+Line 1551:     classification_report(
+Line 1563: cm_test = confusion_matrix(
+Line 1715:         pred_idx = np.argmax(probs)
+
+--- PREPROCESSING_AND_AUGMENTATION ---
+Line 669: IMG_SIZE = (224, 224)
+Line 723: IMG_SIZE = (224, 224)
+Line 738:     image = tf.image.resize(
+Line 741:         method=tf.image.ResizeMethod.BILINEAR
+Line 752: # Training augmentation
+Line 755: train_augmentation = tf.keras.Sequential([
+Line 756:     tf.keras.layers.RandomFlip(
+Line 760:     tf.keras.layers.RandomRotation(
+Line 768:     tf.keras.layers.RandomContrast(
+Line 772: ], name="corn_train_augmentation")
+Line 776:     image = train_augmentation(
+Line 926: IMG_SIZE = (224, 224)
+Line 1105: # Keep BatchNormalization frozen throughout fine-tuning.
+Line 1116:     elif isinstance(layer, keras.layers.BatchNormalization):
+Line 1232:         if isinstance(layer, keras.layers.BatchNormalization):
+Line 1594: IMG_SIZE = (224, 224)
+Line 1616:         if isinstance(layer, keras.layers.BatchNormalization):
+Line 1708:         img = img.resize((224, 224))
+
+--- SAVING_AND_REPRODUCIBILITY ---
+Line 88:             file_hash = hashlib.sha256(f.read()).hexdigest()
+Line 755: train_augmentation = tf.keras.Sequential([
+Line 756:     tf.keras.layers.RandomFlip(
+Line 760:     tf.keras.layers.RandomRotation(
+Line 764:     tf.keras.layers.RandomZoom(
+Line 768:     tf.keras.layers.RandomContrast(
+Line 923: from tensorflow.keras import layers
+Line 981: CHECKPOINT_DIR = os.path.join(STAGE1_DIR, "checkpoints")
+Line 983: os.makedirs(CHECKPOINT_DIR, exist_ok=True)
+Line 988: print(f"Checkpoints:{CHECKPOINT_DIR}")
+Line 991:     keras.callbacks.ModelCheckpoint(
+Line 993:             CHECKPOINT_DIR,
+Line 994:             "stage1_best.weights.h5"
+Line 999:         save_weights_only=True,
+Line 1022: print("Checkpoint: best validation loss")
+Line 1325: STAGE2_CHECKPOINT_DIR = os.path.join(
+Line 1327:     "checkpoints"
+Line 1330: os.makedirs(STAGE2_CHECKPOINT_DIR, exist_ok=True)
+Line 1334: print("Checkpoints:", STAGE2_CHECKPOINT_DIR)
+Line 1340:     keras.callbacks.ModelCheckpoint(
+Line 1342:             STAGE2_CHECKPOINT_DIR,
+Line 1343:             "stage2_best.weights.h5"
+Line 1348:         save_weights_only=True,
+Line 1371: print("Checkpoint: stage2_best.weights.h5")
+Line 1576: # Verify the Stage 2 best checkpoint exists
+Line 1580: BEST_WEIGHTS = "/content/drive/MyDrive/AgroVision_Corn_EfficientNetB0/stage2_finetuning/checkpoints/stage2_best.weights.h5"
+Line 1592: from tensorflow.keras import layers
+Line 1639: corn_model.load_weights(BEST_WEIGHTS)
+Line 1650: MODEL_PATH = f"{MODEL_DIR}/Corn_EfficientNetB0.keras"
+Line 1656: corn_model.save(MODEL_PATH)
+Line 1662: # Verify the saved .keras model can be loaded
+Line 1666: print("✅ .keras model loaded successfully")
+Line 1689: MODEL_PATH = "/content/drive/MyDrive/AgroVision_Corn_EfficientNetB0/final_model/Corn_EfficientNetB0.keras"
+
+LIMITATIONS
+- Automatically detected metrics are search hints only. Confirm values against the original evaluation code and outputs.

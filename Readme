@@ -1,0 +1,143 @@
+# File Compression Tool – Huffman Coding
+
+A C++ based lossless file compression and decompression utility implemented using the **Huffman Coding algorithm**. It assigns variable-length binary codes to characters based on their frequency of occurrence to reduce file size while preserving the original content.
+
+## Features
+
+- **Frequency Analysis:** Calculates the frequency of each byte in the input file.
+- **Huffman Tree Construction:** Builds a binary Huffman tree using a priority queue.
+- **Variable-Length Encoding:** Assigns shorter binary codes to frequent characters and longer codes to less frequent characters.
+- **Binary Compression:** Packs encoded bits into bytes and stores them in a compressed file.
+- **Decompression:** Reconstructs the Huffman tree and restores the original file.
+- **Lossless Processing:** Preserves spaces, newlines, punctuation, and other byte values.
+
+## Technologies & Concepts
+
+| Category | Used |
+|---|---|
+| Language | C++ |
+| Algorithm | Huffman Coding |
+| Data Structures | Binary Trees, Priority Queues, Arrays, Vectors |
+| Concepts | File Handling, Bit Manipulation, Binary I/O, Dynamic Memory Management |
+
+## Project Structure
+
+```text
+FileCompression/
+│
+├── include/
+│   └── HuffmanCoding.h
+│
+├── src/
+│   └── HuffmanCoding.cpp
+│
+├── input/
+│   └── sample.txt
+│
+├── output/
+│
+├── main.cpp
+└── README.md
+```
+
+## Requirements
+
+- C++ compiler supporting C++11 or later
+- GCC / MinGW or another compatible compiler
+
+## How to Compile
+
+Open a terminal in the project root directory and run:
+
+```bash
+g++ -std=c++17 -Iinclude main.cpp src/HuffmanCoding.cpp -o FileCompression
+```
+
+On Windows, run:
+
+```powershell
+g++ -std=c++17 -Iinclude main.cpp src/HuffmanCoding.cpp -o FileCompression.exe
+```
+
+## How to Run
+
+On Windows:
+
+```powershell
+.\FileCompression.exe
+```
+
+On Linux:
+
+```bash
+./FileCompression
+```
+
+The application displays the following menu:
+
+```text
+===== FILE COMPRESSION TOOL =====
+
+1. Compress File
+2. Decompress File
+3. Exit
+```
+
+### Compression
+
+1. Place the input file inside the `input` directory.
+2. Select option `1`.
+3. The program reads the file, calculates byte frequencies, and builds the Huffman tree.
+4. The encoded data is saved as `output/compressed.huff`.
+5. The program displays the original size, compressed size, and space saved.
+
+### Decompression
+
+1. Select option `2`.
+2. The program reads `output/compressed.huff`.
+3. It reconstructs the Huffman tree and decodes the stored binary data.
+4. The restored file is saved as `output/restored.txt`.
+
+## Sample Results
+
+| Test Dataset | Original Size | Compressed Size | Space Saved |
+|---|---:|---:|---:|
+| Repetitive text (26 KB) | 26,000 bytes | 13,307 bytes | 48.82% |
+| Text dataset (approx. 34 KB) | 34,363 bytes | 23,198 bytes | 32.49% |
+
+*Compression efficiency depends on the frequency distribution of characters in the input file. Small or highly varied files may not compress efficiently due to metadata overhead.*
+
+## Core Algorithm
+
+Huffman Coding is a greedy algorithm that constructs an optimal prefix-free binary code based on character frequencies.
+
+1. Count the frequency of each character.
+2. Insert character nodes into a min-priority queue.
+3. Repeatedly combine the two nodes with the lowest frequencies.
+4. Continue until a single Huffman tree remains.
+5. Generate binary codes by traversing the tree:
+   - Left edge = `0`
+   - Right edge = `1`
+6. Encode the input and store the compressed data.
+7. Rebuild the tree during decompression to recover the original content.
+
+## Learning Outcomes
+
+Through this project, I explored:
+
+- Implementation of Huffman Coding in C++.
+- Practical use of binary trees and priority queues.
+- Bit-level operations and binary file processing.
+- Dynamic memory allocation and deallocation.
+- Lossless compression and decompression.
+
+## Future Improvements
+
+- Support custom input and output file paths.
+- Improve handling of corrupted compressed files.
+- Optimize memory usage for large files.
+- Add a more flexible interactive interface.
+
+---
+
+**Author:** Darshan B N
